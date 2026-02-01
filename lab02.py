@@ -33,8 +33,8 @@ print(f"The cos of my height is {math.cos(radius):.1f}")
 print(f"The sum of age and 5 is {age + 5}")
 print(f"The difference between my height and 5 and my age is {(age - 5):.1f}")
 print(f"The quotient of my height and 5 and my age is {(age * 5):.1f}")
-print("The remainder of my height and 5 and my age is {(age % 5):.1f}")
-print(f"My age raised to the power of 2 is {math.pow(2, age):.1f}")
+print(f"The remainder of my height and 5 and my age is {(age % 5):.1f}")
+print(f"My age raised to the power of 2 is {math.pow(age,2):.1f}")
 
 fahrenheit = float(input("Enter a temperature in Fahrenheit: "))
 celsius = (fahrenheit - 32) * 5 / 9
