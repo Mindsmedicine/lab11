@@ -40,3 +40,4 @@ print(f"My age raised to the power of 2 is {math.pow(age,2):.1f}")
 fahrenheit = float(input("Enter a temperature in Fahrenheit: "))
 celsius = (fahrenheit - 32) * 5 / 9
 print(f"The temperature in Celsius is {celsius:.1f}\u00b0C")
+
