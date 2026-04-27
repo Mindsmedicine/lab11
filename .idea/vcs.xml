@@ -2,5 +2,8 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/PyLab003" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/PythoLab005" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/PythonLab004" vcs="Git" />
   </component>
 </project>
